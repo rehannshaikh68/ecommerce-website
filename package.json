@@ -1,0 +1,25 @@
+{
+  "name": "electromart-mern",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "ElectroMart - MERN e-commerce store, deployable on Vercel",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "npm run build --prefix frontend",
+    "dev:api": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix frontend",
+    "setup:db": "node scripts/setup-db.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "multer": "^2.4.0"
+  }
+}
